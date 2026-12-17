@@ -1,0 +1,261 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Tailwind CSS Guide</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="bg-slate-950  shadow-lg  text-white px-10 py-5 flex justify-between items-center">
+
+  <div class="flex items-center gap-3 ">
+    <img class="w-10 h-10 object-contain"   src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQa62eb49bsXKvUm8fzxqacVBUVGxEGhr5VfgmwKYS-zH60cQaDT2SHzpw&s=10">
+<h2  class="text-2xl font-extrabold text-cyan-400">
+        Tailwind CSS
+    </h2></div>
+
+    <div class="flex items-center gap-8">
+
+        <a href="#home" class="no-underline text-white hover:text-cyan-400">
+            Home
+        </a>
+
+        <a href="#about" class="no-underline text-white hover:text-cyan-400">
+            What is Tailwind?
+        </a>
+
+        <a href="#features" class="no-underline text-white hover:text-cyan-400">
+            Features
+        </a>
+
+        <a href="#examples" class="no-underline text-white hover:text-cyan-400">
+            Examples
+        </a>
+
+        <a href="#contact" class="no-underline text-white hover:text-cyan-400">
+            Contact
+        </a>
+
+    </div>
+
+</nav>
+<section id="home" class="hero text-center">
+<h1 class="text-5xl font-extrabold text-white">
+  Build Beautiful Websites
+  <span class="text-cyan-400">Faster</span>
+</h1>
+
+<p class="text-lg text-slate-200 mt-5">
+  Learn Tailwind CSS and create modern,
+  responsive and beautiful websites.
+</p>
+
+<button class="mt-8 bg-cyan-400 text-slate-950
+px-8 py-3 rounded-xl font-bold
+hover:bg-cyan-300 hover:scale-105 transition">
+Get Started →
+</button>
+</section>
+
+<section id="about"
+ class="bg-slate-900 py-20 px-10 text-center">
+
+    <h2 class="text-4xl font-bold text-white">
+        What is <span class="text-cyan-400">Tailwind CSS?</span>
+    </h2>
+ <div  class="max-w-6xl mx-auto flex items-center gap-12 mt-5">
+    <p class="text-slate-300 text-lg mt-6 max-w-3xl mx-auto leading-8">
+      Tailwind CSS is a utility-first CSS framework that helps developers create modern and responsive websites easily. It provides ready-made classes for colours, spacing, fonts, layouts and more. Instead of writing lots of custom CSS, developers can style HTML elements directly using Tailwind classes. It makes website design faster, easier and more flexible.
+    </p>
+    <img class="w-full max-w-lg rounded-2xl shadow-2xl" src="https://img-c.udemycdn.com/course/480x270/6541501_7117_3.jpg" alt="">
+</div>
+</section>
+
+<section id="features" class="bg-slate-950 py-20 px-8">
+
+    <div class="max-w-6xl mx-auto">
+
+        <div class="text-center mb-12">
+            <h2 class="text-4xl font-bold text-white">
+                Amazing <span class="text-cyan-400">Features</span>
+            </h2>
+
+            <p class="text-slate-400 mt-4">
+                Everything you need to build better websites.
+            </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+            <div class="bg-slate-900 p-7 rounded-xl border border-slate-800">
+                <h3 class="text-xl font-semibold text-white mb-3">
+                    Fast Development
+                </h3>
+                <p class="text-slate-400 leading-7">
+                    Create website layouts quickly using utility classes.
+                </p>
+            </div>
+
+            <div class="bg-slate-900 p-7 rounded-xl border border-slate-800">
+                <h3 class="text-xl font-semibold text-white mb-3">
+                    Responsive Design
+                </h3>
+                <p class="text-slate-400 leading-7">
+                    Build websites that work on all screen sizes.
+                </p>
+            </div>
+
+            <div class="bg-slate-900 p-7 rounded-xl border border-slate-800">
+                <h3 class="text-xl font-semibold text-white mb-3">
+                    Easy Customization
+                </h3>
+                <p class="text-slate-400 leading-7">
+                    Customize colours, fonts and spacing easily.
+                </p>
+            </div>
+
+            <div class="bg-slate-900 p-7 rounded-xl border border-slate-800">
+                <h3 class="text-xl font-semibold text-white mb-3">
+                    Reusable Classes
+                </h3>
+                <p class="text-slate-400 leading-7">
+                    Reuse utility classes to maintain consistent designs.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section class="container py-5 bg-slate-50 py-16 px-6 mb-10">
+  <h2 class="font-bold text-3xl text-center text-slate-800" style="color: #0F172A; margin-bottom: 20px;">Explore Popular Utility Classes</h2>
+
+  <div class="row g-3 mt-3 ">
+
+    <h3 class="text-2xl font-semibold text-blue-800 ">1.Text Color Utilities</h3>
+<p class="text-blue-500">Blue Text</p>
+<p class="text-red-500">Red Text</p>
+<p class="text-green-500">Green Text</p>
+   
+    <h3 class="text-2xl font-semibold mt-8 text-blue-800 ">2.Background Colour Utilities</h3>
+<div class="bg-blue-500  text-white">Blue Background <br>
+ <small>bg-blue-500</small>
+</div>
+<div class="bg-red-500  text-white">Red Background <br>
+  <small>bg-red-500</small>
+</div>
+<div class="bg-green-500  text-white">Green Background <br>
+  <small>bg-green-500</small>
+</div>
+<div class="bg-yellow-500  text-white">Yellow Background <br>
+  <small>bg-yellow-500</small>
+</div>
+<div class="bg-gray-800 text-white">Dark Background <br>
+  <small>bg-gray-800</small>
+</div>
+<h3 class="text-2xl font-bold mt-8  text-blue-800 ">3. Typography Utilities</h3>
+<h3 class="text-3xl font-bold text-blue-800 text-center">Heading</h3>
+<p class="text-lg font-medium text-center text-slate-600 mt-3">Learn Tailwind CSS typography Utilities.</p>
+  </div>
+   <div class="mb-5">
+    <h3 class="text-2xl font-bold text-blue-800 mb-3">
+      4. Border & Rounded Utilities
+    </h3>
+
+    <div class="bg-white border-2 border-blue-400 rounded-xl p-5 shadow-sm">
+      <h4 class="text-xl font-bold text-slate-800">
+        Border Example
+      </h4>
+      <p class="text-slate-600 mt-2">
+        Create attractive borders and rounded corners.
+      </p>
+    </div>
+  </div>
+</div>
+<h3 class="text-2xl font-semibold mt-8 text-blue-800 ">5.Flexbox Utilities</h3>
+<div class="flex justify-center items-center gap-4">
+  <div>One</div>
+  <div>Two</div>
+</div>
+
+</section>
+
+
+<section id="examples" class="example-section py-5">
+  <div class="container text-center">
+    <h2 class="text-white font-bold text-3xl mb-10">Simple Code Example</h2>
+
+
+    <div class="code-box text-start mt-4">
+      <p class="text-info mb-2">Tailwind CSS Button</p>
+      <pre><code>&lt;button class="bg-blue-500
+text-white px-6 py-3
+rounded-lg hover:bg-blue-700"&gt;
+  Click Me
+&lt;/button&gt;</code></pre>
+    </div>
+
+    <button class="bg-blue-500 text-white px-6 py-3
+      rounded-lg hover:bg-blue-700 mt-4 transition">
+      Click Me
+    </button>
+  </div>
+</section>
+
+<section class="container py-5">
+  <h2 class="text-4xl font-bold text-center text-slate-900 mb-3">Why Choose Tailwind CSS?</h2>
+
+  <div class="row mt-4 justify-content-center g-3">
+    
+
+    <div class="d-flex flex-column align-items-center gap-3">
+
+      <p class="text-lg text-slate-700">
+        ✓ Faster Website Development
+      </p>
+
+      <p class="text-lg text-slate-700">
+        ✓ Easy Customization
+      </p>
+
+      <p class="text-lg text-slate-700">
+        ✓ Responsive Layouts
+      </p>
+
+      <p class="text-lg text-slate-700">
+        ✓ Consistent Design
+      </p>
+  </div>
+</section>
+
+<section id="contact" class="contact-section text-center py-5">
+  <div class="container">
+    <h2>Ready to Explore Tailwind CSS?</h2>
+    <p class="mt-3">Start learning and build something amazing!</p>
+    <a href="https://tailwindcss.com/docs" target="_blank"
+      class="btn btn-info mt-3">
+      Official Documentation
+    </a>
+  </div>
+</section>
+
+
+<footer class="bg-dark text-white text-center py-4">
+  <h5 class="text-info mb-2">Tailwind CSS Guide</h5>
+  <p class="mb-3">Learn • Design • Develop</p>
+  <hr>
+  <small class=" ">© 2026 Tailwind CSS Guide . All Rights Reserved</small>
+</footer>
+
+</body>
+</html>
